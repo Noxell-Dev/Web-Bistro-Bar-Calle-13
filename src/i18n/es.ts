@@ -132,7 +132,7 @@ export const es = {
       },
       {
         q: "¿Tienen platos para compartir?",
-        a: "Sí, tenemos una sección entera «Para compartir»: patatas bravas, provolone, croquetas de cocido, de choco o de rabo de toro, gambas pil-pil y jamón ibérico BEHER, entre otros.",
+        a: "Sí, tenemos una sección entera «Para compartir»: patatas bravas, provolone, croquetas de cocido, de choco o de rabo de toro, gambones al pil-pil y jamón ibérico BEHER, entre otros.",
       },
       {
         q: "¿Cuál es la especialidad de la casa?",
@@ -140,7 +140,7 @@ export const es = {
       },
       {
         q: "¿Hacen tapas?",
-        a: "Sí. Montaditos desde 2,50 €, pinchito de pollo, tostón de langostino o queso Camperito frito, además de tostas de sardina, aguacate o rulo de cabra.",
+        a: "Sí. Tapas desde 2,60 €: ensaladilla rusa, boquerones en vinagre, albóndigas en tomate, costillas al ajillo, pinchito de pollo o twister de langostino, además de tostas de sardina, aguacate o rulo de cabra.",
       },
       {
         q: "¿Los postres son caseros?",

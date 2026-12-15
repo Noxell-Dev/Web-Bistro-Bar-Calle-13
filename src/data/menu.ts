@@ -1,6 +1,6 @@
 /**
  * Carta de Bistro Bar Calle 13.
- * Transcripción de la carta impresa del negocio (septiembre 2026).
+ * Transcripción de la carta impresa del negocio (diciembre 2026).
  * Precios en euros, IVA incluido.
  */
 
@@ -49,17 +49,21 @@ export const menu: MenuCategory[] = [
     id: "tapas",
     title: "Tapas",
     items: [
-      { name: "Montadito de pollo/lomo", price: "2,50 €" },
-      { name: "Montadito Chicharrones", price: "3,00 €" },
       { name: "Pinchito de pollo", price: "3,00 €" },
-      { name: "Montadito Serranito (pollo/lomo)", price: "3,50 €" },
-      { name: "Twister langostino", price: "4,00 €" },
+      { name: "Twister de langostino", price: "4,00 €" },
       {
         name: "Queso Camembert frito con mermelada de frambuesa",
         price: "4,50 €",
       },
-      { name: "Jamón de cebo", price: "21,00 €" },
-      { name: "Jamón de bellota", price: "24,00 €" },
+      { name: "Ensaladilla rusa", price: "2,60 €" },
+      { name: "Boquerones en vinagre", price: "3,00 €" },
+      {
+        name: "Ensalada de pimientos asados en horno de leña con Melva y cebolla",
+        price: "3,00 €",
+      },
+      { name: "Albóndigas en tomate", price: "3,00 €" },
+      { name: "Costillas al ajillo", price: "3,00 €" },
+      { name: "Chicharrones caseros", price: "3,00 €" },
       { name: "Salsa extra", price: "0,50 €" },
     ],
   },
@@ -100,13 +104,14 @@ export const menu: MenuCategory[] = [
     title: "Para compartir",
     subtitle: "En el centro de la mesa, como tiene que ser",
     items: [
+      { name: "Nachos", price: "13,00 €" },
       { name: "Patatas bravas", price: "5,50 €" },
       { name: "Patatas bacon y queso", price: "6,00 €" },
       { name: "Provolone con tomate", price: "8,00 €" },
       { name: "Provolone de bacon", price: "8,50 €" },
       { name: "Wok de verduras (pollo o gamba)", price: "12,00 €" },
       { name: "Chicharrones caseros", price: "13,00 €" },
-      { name: "Gambas pil-pil", price: "14,00 €" },
+      { name: "Gambones al pil-pil", price: "14,00 €" },
       {
         name: "Croquetas caseras de cocido",
         halfPrice: "8,50 €",
@@ -153,6 +158,14 @@ export const menu: MenuCategory[] = [
         price: "90,00 €/kg",
       },
       { name: "Rabo de Toro en salsa", price: "25,00 €" },
+      {
+        name: "Cachopo de Jamón Ibérico y queso curado",
+        price: "32,00 €",
+      },
+      {
+        name: "Cachopo de Queso de Cabra y Cebolla Caramelizada",
+        price: "32,00 €",
+      },
       { name: "Salsas", price: "1,50 €" },
     ],
   },
@@ -192,7 +205,7 @@ export const menu: MenuCategory[] = [
         halfPrice: "12,00 €",
         fullPrice: "18,00 €",
       },
-      { name: "Ortiguillas fritas", price: "19,00 €" },
+      { name: "Ortiguillas fritas", price: "18,00 €" },
       { name: "Coquinas", price: "19,00 €" },
       {
         name: "Tostas de atún rojo (4 unidades)",
@@ -201,7 +214,7 @@ export const menu: MenuCategory[] = [
       { name: "Tartar de atún rojo", price: "23,00 €" },
       { name: "Atún Rojo a la plancha", price: "25,00 €" },
       { name: "Pata de pulpo", price: "28,00 €" },
-      { name: "Choco a la plancha", price: "s/p · 40 €/kg" },
+      { name: "Choco a la plancha", price: "s/p · 38 €/kg" },
       { name: "Calamar a la plancha", price: "s/p · 50 €/kg" },
       { name: "Calamar frito Tik Tok", price: "s/p · 50 €/kg" },
     ],
@@ -215,6 +228,7 @@ export const menu: MenuCategory[] = [
       { name: "Flan de huevo", price: "5,00 €" },
       { name: "Tarta de queso al horno", price: "6,00 €" },
       { name: "Tarta de Huesitos", price: "5,00 €" },
+      { name: "Tarta de la abuela", price: "5,50 €" },
     ],
   },
 ];

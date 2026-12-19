@@ -144,7 +144,7 @@ export const es = {
       },
       {
         q: "¿Los postres son caseros?",
-        a: "Sí, la sección se llama «Postres de la casa» por algo: arroz con leche, tocinillo de cielo, flan de huevo, tarta de queso al horno y muerte por chocolate.",
+        a: "Sí, la sección se llama «Postres de la casa» por algo: arroz con leche, tocino de cielo, flan de huevo, tarta de queso al horno, tarta de Huesitos y tarta de la abuela.",
       },
       {
         q: "¿Tienen información de alérgenos?",
